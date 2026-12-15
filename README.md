@@ -7,7 +7,7 @@
 | Student | ZHU LIYU (A206734) |
 | SDG | **6 — Clean Water and Sanitation** |
 | App | SiramIQ — irrigation water logging for smallholder plots |
-| VSR video | https://youtu.be/Q5C9OvK5NdY (unlisted) |
+| VSR video | https://youtu.be/wefGgOTfnM8 (unlisted) |
 | Problem statement | [docs/PROBLEM_STATEMENT.md](docs/PROBLEM_STATEMENT.md) |
 
 ## What the app does
